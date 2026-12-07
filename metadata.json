@@ -1,0 +1,6 @@
+{
+  "name": "Frz Deo — پلتفرم بازی و یادگیری هوشمند",
+  "description": "پلتفرم جامع بازی‌های رقابتی، لیگ‌های فصلی، چالش‌های روزانه و آزمون‌های هوش و سرگرمی ویژه دانش‌آموزان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
